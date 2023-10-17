@@ -8,6 +8,14 @@ return [
             'banco' => 'federal'
         ],
     ],
+    '138.2.242.230' => [
+        'federal' => [
+            'servidor' => 'localhost',
+            'usuario' => 'root',
+            'senha' => 'X#3wKRLxqv@4xX',
+            'banco' => 'federal'
+        ],
+    ],
     'NOTE-GAIDO' => [
         'federal' => [
             'servidor' => 'localhost',

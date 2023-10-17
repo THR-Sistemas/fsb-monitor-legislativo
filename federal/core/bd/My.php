@@ -36,7 +36,7 @@ class My
                         $conf = $conf[$dataSource];
                         $mysqli = mysqli_init();
                         $mysqli->options(MYSQLI_OPT_INT_AND_FLOAT_NATIVE, 1);
-                        $mysqli->real_connect('172.25.0.3', 'root', 'Password123', 'federal');
+                        $mysqli->real_connect($conf->servidor, $conf->usuario, $conf->senha, 'federal');
                         //$mysqli->set_scharset('utf8mb4');
                         self::$conexoes[$dataSource] = $mysqli;
                     } else {
