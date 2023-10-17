@@ -1,0 +1,28 @@
+.mensagem {
+    text-align: center;
+}
+
+.botoes {
+    margin: 1rem 0 0 0;
+    justify-content: space-between;
+}
+
+.botoes button, .botoes a.button {
+    flex: 0 1 calc(50% - 2px);
+    margin: 0;
+}
+
+#sp-host {
+    font-weight: bold;
+}
+
+.stars {
+    display: flex;
+}
+
+.stars .star {
+    background: url("../../core/templates/gaidodev/img/star-yellow.svg") no-repeat center;
+    background-size: contain;
+    flex: 0 0 1rem;
+    height: 1rem;
+}

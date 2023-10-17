@@ -1,0 +1,5 @@
+@media screen and (min-width: 768px) {
+    table.cards.mob td {
+        padding: 0.5rem;
+    }
+}

@@ -1,0 +1,120 @@
+#controles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p.mensagem {
+    text-align: center;
+    margin: 0.5rem;
+}
+
+@media (min-width: 1024px) {
+    #resultado {
+        width: 1024px;
+        margin: auto;
+    }
+}
+
+h2 {
+    font-size: 0.9rem;
+    padding: 0.5rem 0;
+}
+
+#resultado > :is(.atualizacoes, .novos) > div {
+    display: flex;
+    flex-flow: row wrap;
+    /*justify-content: space-between;*/
+}
+
+#resultado > :is(.atualizacoes, .novos) > div > div {
+    flex: 1 1 auto;
+    border: 1px solid #e0e0e0;
+    padding: 0.5rem;
+    border-radius: 4px;
+    margin-bottom: 0.25rem;
+}
+
+@media (min-width: 768px) {
+    #resultado > :is(.atualizacoes, .novos) > div > div {
+        flex: 0 1 calc(50% - 0.25rem);
+        margin: 0 calc(0.25rem) 0.25rem 0;
+    }
+}
+
+@media (min-width: 1024px) {
+    #resultado > :is(.atualizacoes, .novos) > div > div {
+        flex: 0 1 calc(100% / 3 - 0.25rem);
+        margin: 0 calc(0.25rem) 0.25rem 0;
+        display: flex;
+        flex-flow: column nowrap;
+    }
+}
+
+#resultado > :is(.atualizacoes, .novos) > div > div .identificacao {
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+}
+
+#resultado > :is(.atualizacoes, .novos) > div > div .ementa {
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+}
+
+#resultado > :is(.atualizacoes, .novos) > div > div .acoes {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;
+}
+
+#resultado > :is(.atualizacoes, .novos) > div > div .movimento > div {
+    background: #f4f4f4;
+    margin-bottom: 2px;
+    border-radius: 4px;
+    padding: 0.5rem;
+}
+
+#resultado > :is(.atualizacoes, .novos) > div > div .movimento * {
+    font-size: 0.8rem;
+}
+
+.clientes, .termos {
+    display: flex;
+    flex-flow: row wrap;
+    margin-bottom: 0.25rem;
+}
+
+.clientes span, .termos span {
+    border-radius: 3px;
+    margin: 1px;
+    font-size: 0.8rem;
+    padding: 4px;
+}
+
+.clientes span {
+    background: var(--verde1);
+    color: #3e3e3e;
+}
+
+.termos span {
+    background: var(--azul1);
+    color: lightgrey;
+}
+
+.buttons {
+    margin-left: auto;
+}
+
+#data {
+    width: 145px;
+}
+
+@media (min-width: 768px) {
+    #opcoes-pesquisa section {
+        width: 250px;
+    }
+}
+
+.campos > .campo > .controle input[type=radio], .campos > .campo > .controle input[type=checkbox] {
+    display: none;
+}

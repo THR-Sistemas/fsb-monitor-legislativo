@@ -1,0 +1,90 @@
+#b-intervalo {
+    margin-left: 0.5rem;
+    flex: 0 0 60px;
+}
+
+#resultado {
+    margin: auto;
+    position: sticky;
+    top: var(--altura-header);
+    background: var(--fundo);
+}
+
+#resultado .tiles {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+
+#resultado .tiles * {
+    color: #003a5d;
+}
+
+#resultado .tile {
+    flex: 1 1 calc(50% - 1rem);
+    cursor: pointer;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    padding: 1rem;
+    margin: 0.5rem;
+}
+
+#resultado .tile:hover * {
+    color: #12978b;
+}
+
+#resultado .tile.sel {
+    background: #4da9a3;
+}
+
+#resultado .tile.sel * {
+    color: white;
+}
+
+#resultado .quantidade {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+#resultado .relatorio {
+    text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+    header > .banner, .dark header > .banner {
+        flex: 0 1 auto;
+    }
+
+    #resultado {
+        width: 700px;
+    }
+
+    #resultado .tile {
+        flex: 1 1 calc(100% / 3 - 1rem);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    #resultado {
+        width: 1000px;
+    }
+
+    #resultado .tile {
+        flex: 1 1 calc(100% / 6 - 1rem);
+    }
+}
+
+.ementa-temas .temas {
+    margin: 0.5rem 0;
+    display: flex;
+}
+
+.ementa-temas .temas span {
+    font-size: 0.8rem;
+    background: #395a8c;
+    color: white;
+    padding: 0.25rem;
+    margin: 0 1px 1px 0;
+    border-radius: 4px;
+}

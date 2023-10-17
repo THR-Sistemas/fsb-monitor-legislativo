@@ -1,0 +1,27 @@
+@import "tabs.css";
+
+tr :is(button.arrow-up, button.arrow-down) {
+    visibility: hidden;
+}
+
+tr.checked :is(button.arrow-up, button.arrow-down) {
+    visibility: visible;
+}
+
+tr.checked:first-child button.arrow-up {
+    visibility: hidden;
+}
+
+tr.checked:last-child button.arrow-down {
+    visibility: hidden;
+}
+
+th, td {
+    padding: 1rem 0;
+}
+
+@media (min-width: 768px) {
+    th, td {
+        padding: 0 0.5rem;
+    }
+}

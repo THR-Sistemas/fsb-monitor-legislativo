@@ -1,0 +1,12 @@
+#termos-cliente textarea {
+    display: block;
+    margin: auto;
+    height: calc(50vh);
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    #termos-cliente textarea {
+        width: 500px;
+    }
+}

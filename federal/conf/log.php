@@ -1,0 +1,12 @@
+<?php
+return [
+    'localhost' => 'D:\wamp\Apache24\htdocs\files\logs',
+    'NOTE-GAIDO' => 'F:\wamp\Apache24\htdocs\files\logs',
+    'DESK-GAIDO' => 'D:\wamp\Apache24\htdocs\files\logs',
+    'gaido.dev' => '/var/www/html/files/logs',
+    'lemp' => '/var/www/html/files/logs',
+    'php81' => '/var/www/html/files/logs',
+    'monitorlegislativo.com.br' => '/var/www/html/files/logs',
+    'monitorlegislativo.dev.br' => '/var/www/html/files/logs',
+    'federal.gaido.dev' => '/var/www/html/files/logs',
+];

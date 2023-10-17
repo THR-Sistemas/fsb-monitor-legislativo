@@ -1,0 +1,38 @@
+#conteudo {
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+#conteudo .arte {
+    background: url("como-contratar.jpg") no-repeat center;
+    background-size: contain;
+    height: calc(2 * 100vw / 3);
+}
+
+#conteudo .texto {
+    padding: 0 2rem;
+}
+
+@media (min-width: 1024px) {
+    #conteudo {
+        flex-flow: row nowrap;
+        width: 1024px;
+        margin: auto;
+    }
+
+    #conteudo .arte {
+        order: 2;
+        flex: 0 1 512px;
+        height: calc(2 * 512px / 3);
+    }
+
+    #conteudo .texto {
+        order: 1;
+        flex: 0 1 512px;
+    }
+}
+
+p.destaque {
+    color: var(--azul1);
+    font-weight: bold;
+}

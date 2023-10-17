@@ -1,0 +1,6 @@
+#tabs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.25rem;
+}

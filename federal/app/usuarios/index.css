@@ -1,0 +1,202 @@
+main {
+}
+
+#pesquisa {
+    display: flex;
+    height: 3.5rem;
+    background: var(--fundo);
+    z-index: 1;
+    position: fixed;
+    top: var(--altura-header);
+    left: 0;
+    right: 0;
+    padding: 0 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+table.cards td[data-th="Nome"] {
+    flex: 1 0 75%;
+}
+
+table.cards td[data-th="Conta"] {
+    flex: 1 0 25%;
+}
+
+table.cards td[data-th="E-mail"] {
+}
+
+table.cards td[data-th="Perfil"] {
+    flex: 1 0 25%;
+}
+
+table.cards td[data-th="Status"] {
+    flex: 1 0 25%;
+}
+
+
+#wp-txt, #txt {
+    flex: 1 1 auto;
+    width: 100%;
+}
+
+#cod-conta, #perfil {
+    display: none;
+}
+
+
+#resultado {
+    padding-top: 2rem;
+    margin: 0 auto;
+}
+
+#pesquisa.scroll {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.dark #pesquisa.scroll {
+    border-bottom: 1px solid #131c26;
+}
+
+#pesquisa label {
+    display: none;
+}
+
+@media (min-width: 768px) {
+
+    main {
+        overflow-x: visible;
+    }
+
+    input, select {
+        border: 1px solid #ebebeb;
+    }
+
+    input[type=search] {
+        background-position: 0.3rem center;
+    }
+
+    #wp-txt, #txt {
+        flex: 0 0 275px;
+    }
+
+    #cod-conta, #perfil {
+        display: block;
+    }
+
+    table.cards.mob tr {
+        border: none;
+        border-bottom: 1px solid #e0e0e0;
+    }
+
+    #pesquisa label {
+        display: block;
+        color: #7e7e7e;
+        font-size: 0.8rem;
+    }
+
+    #pesquisa > div {
+        margin: 0 0.2rem;
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    button.filter {
+        display: none;
+    }
+
+    #resultado {
+        padding-top: 2.75rem;
+    }
+
+    body.menu-docado #pesquisa {
+        left: var(--deslocamento-docado);
+    }
+
+    #txt {
+        flex: 0 0 275px;
+    }
+
+    body.scroll.modal-aberto #pesquisa {
+        padding-right: 34px;
+    }
+}
+
+#m-excluir section {
+    max-width: 400px;
+}
+
+#m-excluir p {
+    margin: 1rem 0;
+}
+
+#m-excluir button {
+    flex: 1 1 0;
+}
+
+#sp-nome {
+    font-weight: bold;
+}
+
+table.cards.no-master td.master-only, table.cards.no-master th.master-only {
+    display: none;
+}
+
+#m-share section {
+    max-width: 300px;
+}
+
+#m-share h1, #m-share .botoes, #m-share p {
+    margin: 1rem 0;
+}
+
+#m-share .botoes {
+    flex-flow: row wrap;
+}
+
+#m-share .botoes button, #m-share .botoes a.button {
+    flex: 1 1 100%;
+    margin: 0.1rem 0;
+}
+
+#filtro section {
+    height: calc(100vh - 8rem);
+    display: flex;
+    flex-direction: column;
+}
+
+#filtro .opcoes {
+    flex: 1 1 auto;
+    overflow: auto;
+}
+
+#filtro .botoes {
+    margin-top: 1rem;
+}
+
+#filtro .botoes button {
+    flex: 1 1 0;
+}
+
+#filtro .grupo a {
+    display: block;
+    padding: 0.75rem;
+    font-size: 0.9rem;
+    border-radius: 4px;
+}
+
+#filtro .grupo a.sel {
+    background: #e8f0fe;
+    color: #5f6368;
+}
+
+.profinanc #filtro .grupo a.sel {
+    background: var(--tema);
+}
+
+#filtro h2 {
+    color: #717479;
+    font-size: 0.8rem;
+}

@@ -1,0 +1,22 @@
+td.termos div {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+td.termos span {
+    background: #f2f2f2;
+    color: #030303;
+    font-size: 0.8rem;
+    padding: 2px;
+    border-radius: 3px;
+    margin: 1px;
+}
+
+.dark td.termos span {
+    background: #383838;
+    color: #f5f5f5;
+}
+
+table.cards.mob td {
+    padding: 0.25rem;
+}

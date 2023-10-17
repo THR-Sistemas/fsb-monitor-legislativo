@@ -1,0 +1,272 @@
+input:not([type=radio]):not([type=checkbox]):not([type=file]), select, textarea {
+    border-radius: 0;
+    outline: none;
+    display: block;
+    padding: 0.5rem;
+}
+
+input:not([type=radio]):not([type=checkbox]):not([type=file]):not([type=range]), select, textarea {
+    appearance: none;
+}
+
+select {
+    appearance: auto;
+}
+
+input {
+    border: 1px solid #ececec;
+}
+
+.dark input {
+    border: none;
+}
+
+input:not([type=radio]):not([type=checkbox]):not([type=range]), textarea {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.dark input, .dark select, .dark textarea {
+    border: none;
+    background: #192734;
+    color: #626262;
+}
+
+input:not([type=checkbox]):not([type=radio]):not([type=range]), textarea {
+    -webkit-appearance: none;
+    -webkit-border-radius: 0;
+}
+
+input[type=number] {
+    text-align: right;
+}
+
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+
+select, option {
+    background: var(--fundo);
+}
+
+input {
+    font-size: 0.9rem;
+}
+
+input:disabled, select:disabled, textarea:disabled {
+    -webkit-text-fill-color: currentColor;
+    opacity: 1;
+}
+
+input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px white inset;
+}
+
+input[type=search]:not([type=radio]):not([type=checkbox]):not([type=file]) {
+    padding-left: 1rem;
+    border: 1px solid #dfe1e5;
+}
+
+.dark input[type=search]:not([type=radio]):not([type=checkbox]):not([type=file]) {
+    background-color: #192734;
+    border: none;
+}
+
+input[type=search]::-webkit-search-decoration,
+input[type=search]::-webkit-search-cancel-button,
+input[type=search]::-webkit-search-results-button,
+input[type=search]::-webkit-search-results-decoration {
+    -webkit-appearance: none;
+}
+
+.campos {
+    margin: 0.5rem 0;
+}
+
+.campos > .campo > .rotulo label, .campos > .campo > .controle label {
+    color: #7e7e7e;
+    font-size: 0.8rem;
+}
+
+.campos > .campo.required > .rotulo label::after, .campos > .campo.required > .controle label::after {
+    content: "*";
+    color: #721c24;
+}
+
+.campos > .campo input, .campos > .campo textarea, .campos > .campo select {
+    outline: none;
+    height: 3rem;
+    font-size: 1rem;
+    border: none;
+    background: #f5f5f5;
+    color: #626262;
+    border-bottom: 1px solid #8e8e8e;
+    width: 100%;
+}
+
+.campos > .campo input[type=file], input[type=file] {
+    display: none;
+}
+
+.campos > .campo :is(input[type=time], input[type=date], input[type=datetime-local]) {
+    height: auto;
+    text-align: center;
+    padding: 0.75rem;
+}
+
+.dark .campos > .campo input, .dark .campos > .campo textarea, .dark .campos > .campo select {
+    background: #192734;
+    border-bottom: 1px solid #8899a6;
+}
+
+.campos > .campo textarea {
+    padding: 12px 0.75rem;
+}
+
+.campos > .campo input[type=search] {
+    background-image: url("../img/search.svg");
+    background-repeat: no-repeat;
+    background-position: top 12px right 10px;
+}
+
+.campos > .campo input[type=checkbox], .campos > .campo input[type=radio] {
+    width: auto;
+}
+
+.campos > .campo input[type=date]::-webkit-inner-spin-button,
+.campos > .campo input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.campos.pequenos > .campo input, .campos.pequenos > .campo textarea, .campos.pequenos > .campo select {
+    height: 2.25rem;
+    font-size: 0.9rem;
+    padding: 0;
+}
+
+.campos.pequenos option {
+    font-size: 0.9rem;
+}
+
+.campos > .campo input[type=checkbox], .campos > .campo input[type=radio] {
+    height: auto;
+}
+
+.campos > .campo textarea {
+    height: 4rem;
+}
+
+.campos > .campo input:hover, .campos > .campo textarea:hover, .campos > .campo select:hover {
+    background-color: #ececec;
+    border-bottom: 1px solid #1f1f1f;
+}
+
+.dark .campos > .campo input:hover, .dark .campos > .campo textarea:hover, .dark .campos > .campo select:hover {
+    background-color: #192734;
+    border-bottom: 1px solid #8899a6;
+}
+
+.campos > .campo input:focus, .campos > .campo textarea:focus, .campos > .campo select:focus {
+    background-color: #dcdcdc;
+    border-bottom: 2px solid #6062ac;
+    padding: 5px 0.5rem 3px 0.5rem;
+}
+
+.campos > .campo :is(input[type=time]:focus, input[type=date]:focus, input[type=datetime-local]:focus) {
+    border-bottom-width: 1px;
+    padding: 0.75rem;
+}
+
+.campos > .campo :is(input[type=time]:focus) {
+    padding: 0.75rem 0.5rem;
+}
+
+.campos > .campo select:focus {
+    padding: 5px 0.5rem 4px 0.5rem;
+}
+
+.campos > .campo input[type=search]:focus {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.dark .campos > .campo input:focus, .dark .campos > .campo textarea:focus, .dark .campos > .campo select:focus {
+    background-color: #192734;
+    border-bottom: 2px solid #1da1f2;
+}
+
+.campos > .campo textarea:focus {
+    padding: 12px 0.75rem 3px 0.75rem;
+}
+
+.campos.pequenos > .campo input:focus, .campos.pequenos > .campo textarea:focus, .campos.pequenos > .campo select:focus {
+    padding: 1px 0 0 0;
+}
+
+
+.campos > .campo input[type=number]::-webkit-inner-spin-button,
+.campos > .campo input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.campos > .campo input.invalid:not([type=checkbox]):not([type=radio]),
+.campos > .campo select.invalid,
+.campos > .campo textarea.invalid {
+    border-bottom: 2px solid #721c24;
+    padding: 5px 0.5rem 3px 0.5rem;
+}
+
+.dark .campos > .campo input.invalid:not([type=checkbox]):not([type=radio]),
+.dark .campos > .campo select.invalid,
+.dark .campos > .campo textarea.invalid {
+    border-bottom: 2px solid #721c24;
+    padding: 5px 0.5rem 3px 0.5rem;
+}
+
+.campos {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+
+.campos > .campo {
+    flex: 1 1 calc(100% - 0.5rem);
+}
+
+.campos > .campo.checks {
+    padding: 0.5rem 0;
+}
+
+.campos > .campo .rotulo {
+    margin: 0 0 0 0;
+}
+
+.campos > .campo .controle label {
+    padding: 0.5rem 0;
+}
+
+.controle.checks label {
+    flex: 1 1 auto;
+    justify-content: flex-start;
+}
+
+.campos > .campo .controle.checks label {
+    padding: 0.75rem;
+    margin: 1px;
+}
+
+.controle.checks input {
+    display: block;
+}
+
+@media (min-width: 768px) {
+    .controle.checks {
+        min-height: 3rem;
+    }
+}
+
+input.money {
+    text-align: right;
+}

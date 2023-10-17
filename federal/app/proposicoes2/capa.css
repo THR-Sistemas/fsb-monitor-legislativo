@@ -1,0 +1,115 @@
+@import "tabs.css";
+@import "../../core/templates/gaidodev/css/mon-editor.css";
+
+#c-municipio .controle {
+    flex-flow: row nowrap;
+}
+
+#c-municipio .controle span {
+    flex: 1 1 auto;
+}
+
+#c-municipio {
+    flex: 1 1 calc(100% - 75px);
+}
+
+#c-uf {
+    flex: 0 0 75px;
+}
+
+p.mensagem {
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    form {
+        width: 400px;
+        margin: auto;
+    }
+
+    .campos > .campo.terco {
+        flex: 0 1 calc(100% / 3 - 0.5rem);
+    }
+
+    .campos > .campo.meio {
+        flex: 0 1 calc(100% / 2 - 0.5rem);
+    }
+}
+
+div.autores {
+    flex: 1 1 100%;
+}
+
+.autor {
+    display: flex;
+    align-items: center;
+}
+
+.autor span {
+    flex: 1 1 auto;
+}
+
+#b-incluir-autor {
+    margin: 0.5rem auto;
+}
+
+.controle.checks.setores label {
+    flex: 1 1 calc(50% - 1rem);
+}
+
+@media (min-width: 768px) {
+    .controle.checks.setores label {
+        flex: 1 1 auto;
+    }
+}
+
+.controle.segmentos .checks label, .controle.assuntos .checks label {
+    flex: 0 1 auto;
+    font-size: 0.7rem;
+    padding: 0.25rem;
+    margin: 0 0.2rem 0.2rem 0;
+}
+
+#b-editar-assuntos, #b-editar-segmentos {
+    margin-left: auto;
+    position: sticky;
+    bottom: 0;
+}
+
+form .checks input {
+    display: block;
+}
+
+.controle > .selected {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.controle > .selected span {
+    border-radius: 3px;
+    background: #dddddd;
+    margin: 0 2px 2px 0;
+    font-size: 0.8rem;
+    padding: 0.25rem;
+}
+
+.controle > .selected span:last-child {
+    margin-right: 0;
+}
+
+.campos > .campo .controle.checks.setores label {
+    margin: 0 2px 2px 0;
+}
+
+.botoes {
+    position: sticky;
+    bottom: 0;
+    left: 0.5rem;
+    right: 0.5rem;
+    background: var(--fundo);
+    padding: 0.5rem 0;
+}
+
+.campos > .campo#c-link > .controle {
+    flex-flow: row nowrap;
+}

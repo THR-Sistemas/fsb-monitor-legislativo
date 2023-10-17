@@ -1,0 +1,15 @@
+p.mensagem {
+    text-align: center;
+}
+
+button.todas {
+    flex: 0 0 75px;
+}
+
+table.cards td.pauta, table.cards td.ata, table.cards td.resultado {
+    flex: 0 1 calc(100% / 3);
+}
+
+tr.arquivada button.archive {
+    display: none;
+}

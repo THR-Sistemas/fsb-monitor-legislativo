@@ -1,0 +1,152 @@
+#m-filter section {
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+#m-filter section .controles {
+    flex: 1 1 auto;
+    overflow: auto;
+}
+
+.ufs label {
+    flex: 0 1 calc(100% / 3 - 2px);
+}
+
+@media (min-width: 768px) {
+    #m-filter section {
+        width: 500px;
+    }
+
+    .ufs label {
+        flex: 0 1 calc(100% / 4 - 2px);
+    }
+}
+
+#sp-tudo, #sp-municipio, label span {
+    font-size: 0.8rem;
+}
+
+#m-filter section p {
+    font-size: 0.8rem;
+}
+
+#m-filter .botoes {
+    margin: 0.5rem 0;
+}
+
+#m-filter .botoes button {
+    flex: 1 0 0;
+}
+
+.checks label {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.checks input {
+    display: block;
+    margin-right: 0.25rem;
+}
+
+#proposicoes {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+#proposicoes > .proposicao {
+    flex: 1 1 100%;
+    padding: 1rem;
+    background: #f4f4f4;
+    margin-bottom: 0.25rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    -webkit-tap-highlight-color: transparent;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: flex-start;
+}
+
+#proposicoes > .proposicao.arquivado-norma {
+    background: #f0edd9;
+}
+
+@media (min-width: 768px) {
+    #proposicoes > .proposicao {
+        flex: 0 1 calc(100% / 2 - 0.25rem);
+        margin-bottom: 0.25rem;
+        margin-right: 0.25rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    #proposicoes > .proposicao {
+        flex: 0 1 calc(100% / 3 - 0.25rem);
+        margin-bottom: 0.25rem;
+        margin-right: 0.25rem;
+    }
+}
+
+@media (min-width: 1366px) {
+    #proposicoes > .proposicao {
+        flex: 0 1 calc(100% / 4 - 0.25rem);
+        margin-bottom: 0.25rem;
+        margin-right: 0.25rem;
+    }
+}
+
+@media (min-width: 1920px) {
+    #proposicoes > .proposicao {
+        flex: 0 1 calc(100% / 5 - 0.25rem);
+        margin-bottom: 0.25rem;
+        margin-right: 0.25rem;
+    }
+}
+
+#proposicoes > .proposicao:hover {
+    background: #ececec;
+}
+
+#proposicoes > .proposicao.arquivado-norma:hover {
+    background: #f0edd9;
+}
+
+#proposicoes .identificacao {
+    color: #030303;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    flex: 1 1 100%;
+}
+
+#proposicoes .since {
+    font-size: 0.7rem;
+    flex: 1 1 100%;
+    margin-top: auto;
+    text-align: right;
+}
+
+#proposicoes .temas {
+    display: flex;
+    flex-flow: row wrap;
+    margin-bottom: 0.5rem;
+}
+
+#proposicoes .tema {
+    font-size: 0.8rem;
+    background: #395a8c;
+    color: white;
+    padding: 0.25rem;
+    border-radius: 4px;
+    margin: 0 1px 1px 0;
+}
+
+#proposicoes .mensagem {
+    flex: 1 1 100%;
+    text-align: center;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+a.button.excel, a.button.download {
+    margin-left: auto;
+}

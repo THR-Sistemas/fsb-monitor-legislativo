@@ -1,0 +1,10 @@
+#termos {
+    height: 30rem;
+}
+
+@media (min-width: 768px) {
+    form {
+        margin: auto;
+        width: 500px;
+    }
+}

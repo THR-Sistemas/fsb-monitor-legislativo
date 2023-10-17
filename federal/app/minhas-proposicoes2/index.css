@@ -1,0 +1,241 @@
+#filtro > div {
+    width: calc(100vw - 1rem);
+    padding-bottom: 0;
+}
+
+#filtro > div .controles {
+    position: sticky;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--fundo);
+    padding: 0.5rem 0 1rem 0;
+}
+
+#filtro .resultados {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+#filtro .botoes button {
+    margin: 0 0.125rem;
+    flex: 1 0 0;
+}
+
+.checks label {
+    padding: 0.5rem;
+    flex-flow: row wrap;
+}
+
+.checks label.trans {
+    transition: background-color 0.5s;
+}
+
+.checks label span {
+    font-size: 0.65rem;
+    font-style: italic;
+    margin-left: 0.25rem;
+}
+
+label.impacto, label.status {
+    flex: 1 0 0;
+}
+
+.impacto.checks label {
+    flex: 0 0 calc(100% / 2 - 2px);
+}
+
+.temas.checks label {
+    flex: 0 0 calc(100% / 2 - 2px);
+}
+
+.ufs.checks label {
+    flex: 0 0 calc(100% / 3 - 2px);
+}
+
+.municipios.checks label {
+    flex: 0 0 calc(100% / 2 - 2px);
+}
+
+@media screen and (min-width: 768px) {
+    #filtro .botoes button {
+        flex: 0 0 150px;
+    }
+
+    .impacto.checks label {
+        flex: 0 0 calc(100% / 4 - 2px);
+    }
+
+    .temas.checks label {
+        flex: 0 0 calc(100% / 3 - 2px);
+    }
+
+    .ufs.checks label {
+        flex: 0 0 calc(100% / 6 - 2px);
+    }
+
+    .municipios.checks label {
+        flex: 0 0 calc(100% / 3 - 2px);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    #filtro > div {
+        width: 800px;
+    }
+}
+
+#resultados {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+#proposicoes {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+#proposicoes > .proposicao {
+    flex: 1 1 100%;
+    padding: 1rem;
+    background: #f4f4f4;
+    margin-bottom: 0.25rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    -webkit-tap-highlight-color: transparent;
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+#proposicoes > .proposicao.arquivado {
+    opacity: 0.5;
+}
+
+#proposicoes > .proposicao.arquivado:hover {
+
+}
+
+#proposicoes > .proposicao.norma {
+    background: #c8ffc8;
+}
+
+#proposicoes > .proposicao.norma:hover {
+    background: #b4e6b4;
+}
+
+@media (min-width: 768px) {
+    #proposicoes > .proposicao {
+        flex: 0 1 calc(100% / 2 - 0.25rem);
+        margin-bottom: 0.25rem;
+        margin-right: 0.25rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    #proposicoes > .proposicao {
+        flex: 0 1 calc(100% / 3 - 0.25rem);
+        margin-bottom: 0.25rem;
+        margin-right: 0.25rem;
+    }
+}
+
+@media (min-width: 1366px) {
+    #proposicoes > .proposicao {
+        flex: 0 1 calc(100% / 4 - 0.25rem);
+        margin-bottom: 0.25rem;
+        margin-right: 0.25rem;
+    }
+}
+
+@media (min-width: 1920px) {
+    #proposicoes > .proposicao {
+        flex: 0 1 calc(100% / 5 - 0.25rem);
+        margin-bottom: 0.25rem;
+        margin-right: 0.25rem;
+    }
+}
+
+#proposicoes > .proposicao:hover {
+    background: #ececec;
+}
+
+#proposicoes .proposicao .novidade {
+    background: #12978b;
+    color: white;
+    border-radius: 4px;
+    padding: 4px;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+    display: none;
+    align-self: flex-start;
+}
+
+#proposicoes .proposicao.novidade .novidade {
+    display: flex;
+}
+
+#proposicoes .identificacao {
+    color: #030303;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+#proposicoes .since {
+    font-size: 0.7rem;
+    margin-top: auto;
+    text-align: right;
+}
+
+#proposicoes .status {
+    color: #555555;
+}
+
+#proposicoes .temas {
+    display: flex;
+    flex-flow: row wrap;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    align-self: flex-start;
+}
+
+#proposicoes .tema {
+    font-size: 0.8rem;
+    background: #395a8c;
+    color: white;
+    padding: 0.25rem;
+    border-radius: 4px;
+    margin: 0 1px 1px 0;
+}
+
+#proposicoes .tema.impacto {
+    background: #8dcd13;
+    color: #395a8c;
+    font-weight: bold;
+    text-align: center;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+#proposicoes .tema.impacto.negativo {
+    background: #cc3a21;
+    color: white;
+}
+
+#proposicoes .mensagem {
+    flex: 1 1 100%;
+    text-align: center;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+a.button.download {
+    margin-left: auto;
+}
+
+#b-more {
+    margin-top: 0.5rem;
+}
+
+.ementa {
+    color: black;
+}

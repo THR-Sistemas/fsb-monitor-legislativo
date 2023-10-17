@@ -1,0 +1,25 @@
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+#b-salvar, #b-cancelar {
+    flex: 1 1 0;
+}
+
+@media (min-width: 768px) {
+
+    form {
+        margin: auto;
+    }
+
+}
+
+.botoes {
+    flex: 1 1 auto;
+    margin: 0.5rem 0;
+}
+
+#b-senha {
+    user-select: none;
+}

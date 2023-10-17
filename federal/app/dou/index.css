@@ -1,0 +1,81 @@
+main {
+    background: #ebecf0;
+}
+
+.dark main {
+    background: var(--fundo);
+}
+
+#dous {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+#dous .dou {
+    padding: 0.5rem;
+    cursor: pointer;
+    margin: 4px;
+    background: white;
+    border-radius: 4px;
+    flex: 1 1 100%;
+}
+
+.dark #dous .dou {
+    background: var(--fundo);
+}
+
+@media (min-width: 768px) {
+    #dous .dou {
+        flex: 0 1 calc(100% / 5 - 8px);
+    }
+}
+
+#dous .data {
+    text-align: center;
+    padding-bottom: 0.5rem;
+    color: #555555;
+    font-weight: bold;
+}
+
+#dous .secoes {
+    display: flex;
+    justify-content: center;
+}
+
+#dous .secoes .secao {
+    padding: 0.25rem 1rem;
+    margin: 1px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    flex: 1 0 50%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+}
+
+#dous .secoes .secao > div {
+    flex: 0 1 auto;
+    text-align: left;
+    font-size: 0.8rem;
+}
+
+#dous .secoes .secao > div.seca {
+    flex: 1 1 100%;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+}
+
+#dous .secoes .secao > div.arts {
+    background: url("../../core/templates/federal/img/brasao-brasil.svg") no-repeat left center;
+    padding-left: 1.25rem;
+
+}
+
+#dous .secoes .secao > div.cruz {
+    background: url("../../core/templates/gaidodev/img/query-stats.svg") no-repeat left center;
+    background-size: 1rem;
+    padding-left: 1.25rem;
+
+}

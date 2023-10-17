@@ -1,0 +1,28 @@
+p.mensagem {
+    text-align: center;
+}
+
+td span {
+    font-size: 0.8rem;
+    display: none;
+}
+
+tr.apensado td span {
+    display: block;
+    height: 2.1rem;
+    line-height: 2.1rem;
+}
+
+tr.apensado td button.flat {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    td.ementa div {
+        width: 64ch;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        font-size: 0.8rem;
+    }
+}

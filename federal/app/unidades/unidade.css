@@ -1,0 +1,32 @@
+.botoes button, .botoes a.button {
+    flex: 1 1 0;
+}
+
+@media (min-width: 1024px) {
+
+    .botoes {
+        margin: 1rem 0;
+    }
+
+    .botoes button, .botoes a.button {
+        flex: 0 0 100px;
+    }
+
+    form {
+        width: 600px;
+        margin: auto;
+    }
+
+    #c-numero, #c-complemento, #c-bairro {
+        flex: 0 0 calc(100% / 3 - 0.25rem);
+    }
+
+    #c-uf, #c-cidade {
+        flex: 0 0 calc(100% / 2 - 0.25rem);
+    }
+
+    #c-telefone1, #c-telefone2, #c-telefone3 {
+        flex: 0 0 calc(100% / 3 - 0.25rem);
+    }
+
+}

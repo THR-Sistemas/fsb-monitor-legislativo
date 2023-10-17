@@ -1,0 +1,13 @@
+.dark table.cards.mob tr:hover td, table.cards.mob tr:hover td {
+    background: transparent;
+}
+
+input {
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    input.nome {
+        width: 400px;
+    }
+}

@@ -1,0 +1,133 @@
+#carousel {
+    height: 50vh;
+    display: flex;
+    overflow: hidden;
+    scroll-behavior: smooth;
+}
+
+#carousel img {
+    width: 100vw;
+    object-fit: cover;
+}
+
+#carousel img {
+    width: 100vw;
+    object-fit: cover;
+}
+
+#carousel::-webkit-scrollbar {
+    display: none;
+}
+
+main {
+    padding: var(--altura-header) 0 0 0;
+}
+
+#carousel-controls {
+    display: flex;
+    height: 1.5rem;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 1rem;
+}
+
+#carousel-controls a {
+    flex: 0 0 1rem;
+    height: 1rem;
+    background: #dbdbdb;
+    margin: 0 0.25rem;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#carousel-controls a.sel {
+    background: var(--turquesa);
+}
+
+#carousel-texts {
+    width: 50vw;
+    margin-left: 40vw;
+}
+
+.botoes {
+    margin-top: 2rem;
+}
+
+.botoes a.button {
+    padding: 1rem 3rem;
+    border-radius: 32px;
+}
+
+@media (min-width: 1024px) {
+    #carousel-controls {
+        padding: 1rem 0;
+    }
+
+    #carousel-texts, .botoes {
+        margin: 0 calc((100vw - 1024px) / 2) 0 auto;
+        width: 400px;
+    }
+
+    .botoes {
+        justify-content: flex-start;
+        margin-top: 1rem;
+    }
+
+    #carousel-texts p {
+        font-size: 1.2rem;
+    }
+}
+
+#carousel-texts p {
+    display: none;
+    font-weight: bold;
+}
+
+#carousel-texts p.show {
+    display: block;
+}
+
+@media (min-width: 1920px) {
+    #carousel {
+        height: 65vh;
+    }
+}
+
+#icon-monitor {
+    position: fixed;
+    top: calc(var(--altura-header) + 50vh - 15rem / 2 - 11px);
+    height: 15rem;
+    width: 9rem;
+    left: 0;
+    background: url("../tpl/monitor/img/icon-monitor.svg") no-repeat -250px 0;
+    background-size: 400px;
+    opacity: 0.9;
+    transition: all ease-out 0.25s;
+    z-index: 1;
+}
+
+.open #icon-monitor {
+    left: 75vw;
+}
+
+@media (min-width: 768px) {
+    .open #icon-monitor {
+        left: 300px;
+    }
+}
+
+@media (min-width: 1024px) {
+    #icon-monitor {
+        top: calc(var(--altura-header) + 50vh - 25rem / 2 - 24px);
+        height: 25rem;
+        width: 50rem;
+        left: 0;
+        background: url("../tpl/monitor/img/icon-monitor.svg") no-repeat;
+    }
+}
+
+@media (min-width: 1920px) {
+    #icon-monitor {
+        top: calc(var(--altura-header) + 65vh - 25rem / 2 - 24px);
+    }
+}

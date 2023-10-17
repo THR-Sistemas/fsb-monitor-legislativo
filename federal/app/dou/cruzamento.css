@@ -1,0 +1,84 @@
+#termos {
+    display: flex;
+    position: sticky;
+    top: calc(var(--altura-header));
+    left: 0;
+    right: 0;
+    background: var(--fundo);
+    padding: 0.5rem;
+    align-items: center;
+}
+
+span.sep {
+    margin: 0 0.5rem;
+    color: #7e7e7e;
+}
+
+#artigos {
+
+}
+
+@media (min-width: 1024px) {
+    #artigos {
+        width: 1000px;
+        margin: auto;
+    }
+}
+
+#artigos .artigo {
+    padding: 0.5rem;
+    border: 1px solid #eceff1;
+    margin: 0.5rem 0;
+}
+
+#artigos .hierarquia {
+    color: #1351b4;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+#artigos .hierarquia span {
+    font-size: 0.8rem;
+    color: #555555;
+}
+
+#artigos .titulo {
+    padding: 0.5rem 0;
+    font-weight: bold;
+    color: #555555;
+}
+
+#artigos .resumo {
+    padding: 0.5rem 0;
+}
+
+#artigos .acoes {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#artigos .termos {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+#artigos .termos .termo {
+    color: #666666;
+    background: #dddddd;
+    font-size: 0.8rem;
+    padding: 0.25rem 0.5rem;
+    margin: 0 2px 2px 0;
+    border-radius: 4px;
+}
+
+p.count {
+    text-align: center;
+}
+
+#artigos .artigo[data-incluido="1"] {
+    background-color: #f5f7f7;
+}
+
+#artigos .artigo[data-incluido="1"] button.check {
+    background-image: url("../../core/templates/gaidodev/img/check-checked.svg");
+}

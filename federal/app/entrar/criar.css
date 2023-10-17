@@ -1,0 +1,10 @@
+@import "form.css";
+
+form {
+    padding-bottom: 0;
+}
+
+#p-email {
+    font-weight: bold;
+    color: #172b4d;
+}

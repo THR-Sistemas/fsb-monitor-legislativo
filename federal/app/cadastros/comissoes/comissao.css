@@ -1,0 +1,14 @@
+@media (min-width: 768px) {
+    form {
+        width: 400px;
+        margin: auto;
+    }
+}
+
+#c-municipio .controle {
+    flex-flow: row nowrap;
+}
+
+#sp-municipio {
+    flex: 1 1 auto;
+}

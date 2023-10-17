@@ -1,0 +1,60 @@
+header > .banner {
+    justify-content: center;
+    font-weight: bold;
+    color: #555555;
+}
+
+.artigo {
+    padding: 0.5rem;
+    border: 1px solid #eceff1;
+    margin: 0.5rem 0;
+}
+
+.termos {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.termos .termo {
+    color: #666666;
+    background: #dddddd;
+    font-size: 0.8rem;
+    padding: 0.25rem 0.5rem;
+    margin: 0 2px 2px 0;
+    border-radius: 4px;
+}
+
+.hierarquia {
+    color: #1351b4;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.hierarquia span {
+    font-size: 0.8rem;
+    color: #555555;
+}
+
+.artigo .titulo {
+    padding: 0.5rem 0;
+    font-weight: bold;
+    color: #555555;
+}
+
+.artigo .resumo {
+    padding: 0.5rem 0;
+}
+
+.artigo .acoes {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+@media (min-width: 1024px) {
+    #artigos {
+        width: 1000px;
+        margin: auto;
+    }
+}
+

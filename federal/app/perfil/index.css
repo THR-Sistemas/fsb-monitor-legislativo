@@ -1,0 +1,29 @@
+#formulario {
+    margin: auto;
+}
+
+#criado-alterado {
+    text-align: right;
+    margin-top: 1rem;
+}
+
+@media (min-width: 768px) {
+
+    .rotulo {
+        min-width: 124px;
+    }
+
+    #formulario {
+        width: 75%;
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    #formulario {
+        width: 50%;
+        margin: auto;
+    }
+
+}

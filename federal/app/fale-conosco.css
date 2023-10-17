@@ -1,0 +1,73 @@
+#conteudo {
+    display: flex;
+    flex-flow: row wrap;
+    margin: 1rem 1.5rem;
+}
+
+#conteudo > div {
+    flex: 1 1 auto;
+}
+
+@media (min-width: 1024px) {
+    .esteira {
+        display: none;
+    }
+
+    #conteudo {
+        margin: 0;
+        flex-flow: row nowrap;
+    }
+
+    #conteudo > div {
+        flex: 0 1 50%;
+        padding: 4rem;
+    }
+
+}
+
+form {
+    margin: 1rem 0;
+}
+
+form > div {
+    display: flex;
+    flex-flow: column nowrap;
+    margin-bottom: 0.5rem;
+}
+
+form label {
+    margin-bottom: 0.5rem;
+}
+
+form label.required::after {
+    content: "*";
+    color: var(--verde1);
+}
+
+form * {
+    font-size: 0.9rem;
+}
+
+#mensagem {
+    height: 10rem;
+}
+
+.botoes button, .botoes a.button {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 32px;
+}
+
+#conteudo .contatos p {
+    padding: 0.5rem 0 0.5rem 1.5rem;
+}
+
+#conteudo .contatos p.whatapp {
+    background: url("../tpl/monitor/img/whatsapp.svg") no-repeat left center;
+    background-size: 1.5rem;
+}
+
+#conteudo .contatos p.email {
+    background: url("../tpl/monitor/img/arroba.svg") no-repeat left center;
+    background-size: 1.5rem;
+}

@@ -1,0 +1,20 @@
+.botoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.5rem auto;
+}
+
+.botoes button, .botoes a.button {
+    border: none;
+    font-size: 0.9rem;
+    color: white;
+    background: var(--turquesa);
+    border-radius: 16px;
+    padding: 0.5rem 1rem;
+}
+
+.botoes button:hover, .botoes a.button:hover {
+    color: var(--azul1);
+    text-decoration: none;
+}

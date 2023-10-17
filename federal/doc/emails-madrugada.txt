@@ -1,0 +1,5 @@
+https://federal.gaido.dev/app/proposicoes2/atualizacoes/atualizacoes-projetos-lei.php
+https://federal.gaido.dev/app/atos/atualizacoes/atualizacoes-atos-executivo.php
+
+https://monitorlegislativo.com.br/app/proposicoes2/atualizacoes/atualizacoes-projetos-lei.php
+https://monitorlegislativo.com.br/app/atos/atualizacoes/atualizacoes-atos-executivo.php
