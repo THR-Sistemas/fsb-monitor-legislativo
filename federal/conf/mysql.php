@@ -8,7 +8,7 @@ return [
             'banco' => 'federal'
         ],
     ],
-    '138.2.242.230' => [
+    'homphp.monitorlegislativo.com.br' => [
         'federal' => [
             'servidor' => 'localhost',
             'usuario' => 'root',
