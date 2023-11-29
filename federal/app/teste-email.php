@@ -6,7 +6,7 @@ include 'teste-email.html.php';
 $body = ob_get_clean();
 gmail(
     'gaido',
-    'luisfernandogaido@gmail.com',
+    'k.germano55@gmail.com',
     'Atualizações dos Projetos de Lei',
     $body,
     false

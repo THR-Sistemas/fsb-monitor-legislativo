@@ -9,4 +9,6 @@ return [
     'monitorlegislativo.com.br' => '/var/www/html/files/logs',
     'monitorlegislativo.dev.br' => '/var/www/html/files/logs',
     'federal.gaido.dev' => '/var/www/html/files/logs',
+    'homphp.monitorlegislativo.com.br' => '/var/www/html/files/logs',
+    '138.2.242.230' => '/var/www/html/files/logs',
 ];

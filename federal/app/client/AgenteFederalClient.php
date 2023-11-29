@@ -11,7 +11,7 @@ use Exception;
 class AgenteFederalClient
 {
 
-    const URL_BASE = 'https://agentefederal.gaido.dev';
+    const URL_BASE = 'https://agentefederal.monitorlegislativo.com.br';
 //    const URL_BASE = 'http://localhost:4016';
 //    const URL_BASE = 'http://167.99.55.99:4016';
     const TOKEN = 'VkxudqMmJTgFfufD';

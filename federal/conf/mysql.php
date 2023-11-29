@@ -8,6 +8,17 @@ return [
             'banco' => 'federal'
         ],
     ],
+<<<<<<< Updated upstream
+=======
+    '138.2.242.230' => [
+        'federal' => [
+            'servidor' => 'localhost',
+            'usuario' => 'root',
+            'senha' => 'X#3wKRLxqv@4xX',
+            'banco' => 'federal'
+        ],
+    ],
+>>>>>>> Stashed changes
     'homphp.monitorlegislativo.com.br' => [
         'federal' => [
             'servidor' => 'localhost',

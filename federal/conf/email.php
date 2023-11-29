@@ -8,6 +8,14 @@ return [
         'de_senha' => '3rDk8B2R',
         'proxy' => false,
     ],
+    'homphp.monitorlegislativo.com.br' => [
+        'email' => 'luisfernandogaido@gmail.com',
+        'senha' => 'wvzyyxmswjqunbrx',
+        'nome' => 'Luís Fernando Gaido',
+        'de' => 'legis@monitorlegislativo.com.br',
+        'de_senha' => '3rDk8B2R',
+        'proxy' => false,
+    ],
     '192.168.0.18' => [
         'email' => 'luisfernandogaido@gmail.com',
         'senha' => 'wvzyyxmswjqunbrx',

@@ -1,3 +1,4 @@
+
 <?php
 use modelo\Contato;
 use modelo\Proposicao;
@@ -21,7 +22,7 @@ foreach ($usuarios as $usuario) {
     $body = ob_get_clean();
     $arrEmails = Contato::emailsAtivos($usuario['codigo']);
     $emails = implode(',', $arrEmails);
-//    $emails = 'luisfernandogaido@gmail.com';
+   // $emails = 'k.germano55@gmail.com';
     gmail(
         'agentefederal',
         $emails,

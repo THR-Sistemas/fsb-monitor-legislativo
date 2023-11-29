@@ -4,6 +4,7 @@ use client\GmailClient;
 include '../../def.php';
 try {
     Aut::filtraLogado();
+  // var_dump($_GET['id']);
     $client = new GmailClient();
     $res = $client->reenvia(Sistema::$app, Aut::usuario()->getNome() ?? 'anônimo', $_GET['id']);
     if ($res != "reenviado\n") {
