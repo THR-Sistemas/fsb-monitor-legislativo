@@ -8,8 +8,6 @@ return [
             'banco' => 'federal'
         ],
     ],
-<<<<<<< Updated upstream
-=======
     '138.2.242.230' => [
         'federal' => [
             'servidor' => 'localhost',
@@ -18,7 +16,6 @@ return [
             'banco' => 'federal'
         ],
     ],
->>>>>>> Stashed changes
     'homphp.monitorlegislativo.com.br' => [
         'federal' => [
             'servidor' => 'localhost',
