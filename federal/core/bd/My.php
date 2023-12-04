@@ -36,11 +36,7 @@ class My
                         $conf = $conf[$dataSource];
                         $mysqli = mysqli_init();
                         $mysqli->options(MYSQLI_OPT_INT_AND_FLOAT_NATIVE, 1);
-<<<<<<< Updated upstream
                         $mysqli->real_connect($conf->servidor, $conf->usuario, $conf->senha, 'federal');
-=======
-                        $mysqli->real_connect('localhost', 'root', 'X#3wKRLxqv@4xX', 'federal');
->>>>>>> Stashed changes
                         //$mysqli->set_scharset('utf8mb4');
                         self::$conexoes[$dataSource] = $mysqli;
                     } else {
