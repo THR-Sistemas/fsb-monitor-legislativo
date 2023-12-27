@@ -1,0 +1,61 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    container_name: php-custom
+    volumes:
+      - ./federal:/var/www/html
+      - ./lib:/var/www/lib
+      - ./logs:/var/www/html/logs
+    networks:
+      - app-network
+
+  nginx:
+    build:
+      context: .
+      dockerfile: Dockerfile.nginx
+    container_name: nginx
+    volumes:
+      - ./federal:/var/www/html
+      - ./conf/nginx/nginx-simple.conf:/etc/nginx/nginx.conf
+    ports:
+      - "8000:80"
+    depends_on:
+      - app
+    networks:
+      - app-network
+    command: /bin/sh -c "while ! nc -z app 9000; do echo 'Waiting for app...'; sleep 1; done; nginx -g 'daemon off;'"
+
+  mysql:
+    image: mysql:8.1
+    container_name: mysql
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - /dump.sql:/docker-entrypoint-initdb.d/dump.sql
+    environment:
+      - MYSQL_ROOT_PASSWORD=root
+      - MYSQL_DATABASE=federal
+    networks:
+      - app-network
+    ports:
+      - 3306:3306
+
+  redis-php:
+    image: redis:latest
+    container_name: redis-php
+    networks:
+      - app-network
+
+  mongodb:
+    image: mongo:latest
+    container_name: mongodb
+    networks:
+      - app-network
+
+volumes:
+  mysql-data:
+
+networks:
+  app-network:
+    driver: bridge

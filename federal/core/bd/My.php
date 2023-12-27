@@ -12,41 +12,48 @@ class My
     const ERR_DUPLICIDADE = 1062;
     const ERR_CHAVE_ESTRANGEIRA = 1451;
 
-    public static $dataSourcePadrao;
-    private static $conexoes = [];
+    private static $dataSourceDefault = null;
+    private static $connections = [];
 
     /**
+     * Establishes a MySQL connection.
      *
-     * @param string $dataSource
-     * @return mysqli
-     * @throws Exception
+     * @param string $dataSource Name of the data source.
+     * @return mysqli MySQLi object on success.
+     * @throws Exception If unable to connect or if configuration is missing.
      */
     public static function con($dataSource = null): mysqli
     {
+        \mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 
-            mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
-            $confs = conf('mysql');
-            $conf = $confs[SERVIDOR] ?? null;
-            if ($conf) {
-                if (!$dataSource) {
-                    $dataSource = self::$dataSourcePadrao ?: array_keys($conf)[0];
+        $confs = conf('mysql');
+        $config = $confs[SERVIDOR] ?? null;
+
+        if (!$config) {
+            throw new Exception('No MySQL configuration for ' . SERVER_CONSTANT . '.');
+        }
+
+        if (!$dataSource) {
+            $dataSource = self::$dataSourceDefault ?: array_keys($config)[0];
+        }
+
+        if (!isset(self::$connections[$dataSource])) {
+            if (isset($config[$dataSource])) {
+                $config = $config[$dataSource];
+                var_dump($config);
+                $mysqli = new mysqli($config['servidor'], $config['usuario'], $config['senha'], $config['banco']);
+                var_dump($mysqli);
+                if ($mysqli->connect_error) {
+                    throw new Exception('Connection failed: ' . $mysqli->connect_error);
                 }
-                if (!isset(self::$conexoes[$dataSource])) {
-                    if (isset($conf[$dataSource])) {
-                        $conf = $conf[$dataSource];
-                        $mysqli = mysqli_init();
-                        $mysqli->options(MYSQLI_OPT_INT_AND_FLOAT_NATIVE, 1);
-                        $mysqli->real_connect($conf->servidor, $conf->usuario, $conf->senha, 'federal');
-                        //$mysqli->set_scharset('utf8mb4');
-                        self::$conexoes[$dataSource] = $mysqli;
-                    } else {
-                        throw new Exception('Conexão MySQL de nome "' . $dataSource . '" não configurada.');
-                    }
-                }
-                return self::$conexoes[$dataSource];
+
+                self::$connections[$dataSource] = $mysqli;
             } else {
-                throw new Exception('Sem conf MySQL para ' . SERVIDOR . '.');
+                throw new Exception('MySQL connection named "' . $dataSource . '" is not configured.');
             }
+        }
+
+        return self::$connections[$dataSource];
     }
 
     /**

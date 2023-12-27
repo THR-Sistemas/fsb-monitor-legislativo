@@ -1,5 +1,6 @@
 <?php
 return [
+    'localhost:8000' => '/var/www/html/logs',
     'localhost' => 'D:\wamp\Apache24\htdocs\files\logs',
     'NOTE-GAIDO' => 'F:\wamp\Apache24\htdocs\files\logs',
     'DESK-GAIDO' => 'D:\wamp\Apache24\htdocs\files\logs',

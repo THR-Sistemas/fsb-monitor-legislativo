@@ -1,5 +1,13 @@
 <?php
 return [
+    'localhost:8000' => [
+        'federal' => [
+            'servidor' => 'localhost',
+            'usuario' => 'root',
+            'senha' => 'root',
+            'banco' => 'federal'
+        ],
+    ],
     'localhost:8081' => [
         'federal' => [
             'servidor' => '172.25.0.3',
