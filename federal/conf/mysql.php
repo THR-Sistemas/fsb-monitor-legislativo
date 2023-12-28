@@ -2,7 +2,7 @@
 return [
     'localhost:8000' => [
         'federal' => [
-            'servidor' => 'localhost',
+            'servidor' => 'mysql',
             'usuario' => 'root',
             'senha' => 'root',
             'banco' => 'federal'

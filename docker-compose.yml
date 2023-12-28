@@ -10,6 +10,8 @@ services:
       - ./logs:/var/www/html/logs
     networks:
       - app-network
+    depends_on:
+      - mysql
 
   nginx:
     build:
@@ -32,7 +34,7 @@ services:
     container_name: mysql
     volumes:
       - mysql-data:/var/lib/mysql
-      - /dump.sql:/docker-entrypoint-initdb.d/dump.sql
+      - ./dump.sql:/docker-entrypoint-initdb.d/dump.sql
     environment:
       - MYSQL_ROOT_PASSWORD=root
       - MYSQL_DATABASE=federal
