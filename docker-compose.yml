@@ -49,11 +49,11 @@ services:
     networks:
       - app-network
 
-  mongodb:
-    image: mongo:latest
-    container_name: mongodb
-    networks:
-      - app-network
+  # mongodb:
+  #   image: mongo:latest
+  #   container_name: mongodb
+  #   networks:
+  #     - app-network
 
 volumes:
   mysql-data:

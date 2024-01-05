@@ -40,9 +40,9 @@ class My
         if (!isset(self::$connections[$dataSource])) {
             if (isset($config[$dataSource])) {
                 $config = $config[$dataSource];
-                var_dump($config);
+                // var_dump($config);
                 $mysqli = new mysqli($config['servidor'], $config['usuario'], $config['senha'], $config['banco']);
-                var_dump($mysqli);
+                // var_dump($mysqli);
                 if ($mysqli->connect_error) {
                     throw new Exception('Connection failed: ' . $mysqli->connect_error);
                 }
